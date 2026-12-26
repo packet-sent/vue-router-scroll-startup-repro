@@ -1,0 +1,1 @@
+{"name":"router-scroll-repro","private":true,"type":"module","scripts":{"test":"node build.mjs && node bench.mjs","test:small":"node build.mjs --small && node bench.mjs"},"dependencies":{"playwright-core":"1.66.1","vite":"8.4.2","vue":"3.5.47","vue-router":"5.7.7"}}
